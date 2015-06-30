@@ -1,6 +1,4 @@
-A Notifier needs to follow the Notifier interface.  
-It looks like this:  
-
+A Notifier needs to follow the Notifier interface:
 
 ```typescript
 // Typescript:
@@ -21,7 +19,7 @@ var INotifier = {
     "sendMessage": function(string, callback) {} 
 }
 ```
-Each function **have** to be implemented.  
+Each function **should** be implemented.  
   
 ##### `getName`
 The `getName` method returns the name of the notifier as a string.  
