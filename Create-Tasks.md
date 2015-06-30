@@ -9,7 +9,7 @@ interface ITask {
   runTask(done: (error: string, message: string, time: number) => void): void;  
 }
 
-// Or in oplain JavaScript:
+// Or in plain JavaScript:
 var ITask = {
   "getName": function() {},
   "getVersion": function() {},
