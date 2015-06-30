@@ -1,4 +1,4 @@
-A Notifier needs to follow the Notifier interface:
+A Notifier is a nodejs module script which needs to follow the Notifier interface:
 
 ```typescript
 // Typescript:
