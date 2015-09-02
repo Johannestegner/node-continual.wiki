@@ -1,22 +1,12 @@
 A Notifier is a nodejs module script which needs to follow the Notifier interface:
 
 ```typescript
-// Typescript:
 interface INotifier {
   getName(): string;
   getVersion(): string;
   sendError(error: string, done: () => void): void;
   sendSuccess(message: string, time: number, done: () => void): void;
   sendMessage(message: string, done: () => void): void;
-}
-
-// Or in plain JavaScript:
-var INotifier = {
-    "getName": function() {},
-    "getVersion": function() {},
-    "sendError": function(string, callback) {},
-    "sendSuccess": function(string, time, callback) {}
-    "sendMessage": function(string, callback) {} 
 }
 ```
 Each function **should** be implemented.  
