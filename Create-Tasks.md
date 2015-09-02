@@ -1,21 +1,12 @@
 A task is a nodejs module script which needs to follow the Task interface:
 
 ```typescript
-// TypeScript:
 interface ITask {
   getName(): string;
   getVersion(): string;
   getDescription(): string;
   runTask(done: (error: string, message: string, time: number) => void): void;  
 }
-
-// Or in plain JavaScript:
-var ITask = {
-  "getName": function() {},
-  "getVersion": function() {},
-  "getDescription": function() {},
-  "runTask": function(callback) {}
-};
 ```
 Each method **should** be implemented.  
   
